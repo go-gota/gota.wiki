@@ -17,7 +17,11 @@ import "github.com/kniren/gota/dataframe"
 import "github.com/go-gota/gota/series"
 ```
 
+## API Documentation
 
+For more information about the API, make sure to check:
 
+* dataframe godoc
+* series godoc
 
 
