@@ -7,3 +7,8 @@ Float
 String
 Bool
 ```
+
+## Constructing a new series
+```
+var xxx = Series.New() ???
+```
