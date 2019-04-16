@@ -1,4 +1,3 @@
-# Series
-
-# Dataframe
-# Usage
+* Series
+* Dataframe
+* Usage
