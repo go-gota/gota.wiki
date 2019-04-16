@@ -1,3 +1,9 @@
 * Overview
-* [Series] (https://github.com/go-gota/gota/wiki/Series)
+- [Series][1] 
 * Dataframe
+
+
+
+
+
+[1]: https://github.com/go-gota/gota/wiki/Series
