@@ -7,13 +7,13 @@ Gota is an implementation of DataFrames and Series written purely in the Go prog
 ## Installation
 Execute the following code snippet on the command to install gota package.
 ```
-go get -u github.com/kniren/gota/dataframe
-go get -u github.com/kniren/gota/series
+go get -u github.com/go-gota/gota/dataframe
+go get -u github.com/go-gota/gota/series
 ```
 
 To use gota in your code, use the `import` statement like this:
 ```
-import "github.com/kniren/gota/dataframe"
+import "github.com/go-gota/gota/dataframe"
 import "github.com/go-gota/gota/series"
 ```
 
@@ -41,6 +41,6 @@ implied. See the License for the specific language governing
 permissions and limitations under the License.
 
 [1]: https://github.com/gonum
-[2]: https://github.com/kniren/gota
+[2]: https://github.com/go-gota/gota
 [3]: https://godoc.org/github.com/kniren/gota/dataframe
 [4]: https://godoc.org/github.com/kniren/gota/series
